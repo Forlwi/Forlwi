@@ -1,16 +1,40 @@
-## Hi there 👋
+## PROJECT PORTOFOLIO
+### By Muhammad Alwi Mujahidin 
 
-<!--
-**Forlwi/Forlwi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Smart Contract Security Researcher | Web Bug Hunter
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔍 Research Focus
+- Smart Contract Audits
+- DeFi Protocol & Architecture Analysis
+- Manual Code Review & Threat Modeling
+- Vulnerability Classification (Reentrancy, Access Control, Front-running)
+- Upgradeable & Proxy Contract Risk Analysis
+
+---
+
+## 🛠 Technical Skills
+- Solidity
+- Foundry (Testing & PoC Simulation)
+- Hardhat
+- Slither (Static Analysis)
+- Echidna (Fuzz Testing)
+- EVM Call Trace Analysis
+
+---
+
+## 📂 Public Work
+- Manual Security Audit Reports
+- Vulnerability Research Lab (Intentionally Vulnerable Contracts)
+- Proof-of-Concept Exploit Simulations
+- CTF & Security Challenge Solutions
+
+---
+
+## 🧠 Research Philosophy
+Focused on understanding protocol design decisions, risk assumptions, and distinguishing between:
+- Bug class
+- Bug variant
+- By-design risk
+- Business trade-offs
