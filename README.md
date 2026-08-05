@@ -1,40 +1,34 @@
 ## PROJECT PORTOFOLIO
 ### By Muhammad Alwi Mujahidin 
 
-Smart Contract Security Researcher | Web Bug Hunter
+Security Researcher & Web Bug Hunter (Web2 & Application Security)
 
 ---
 
 ## 🔍 Research Focus
-- Smart Contract Audits
-- DeFi Protocol & Architecture Analysis
-- Manual Code Review & Threat Modeling
-- Vulnerability Classification (Reentrancy, Access Control, Front-running)
-- Upgradeable & Proxy Contract Risk Analysis
+- **Web Application Security:** Comprehensive vulnerability assessment aligned with the OWASP Top 10.
+- **API Security & Access Control:** Identifying Broken Object Level Authorization (BOLA), missing function-level access control, and authentication logic flaws.
+- **Bug Bounty Hunting:** Active discovery, reproduction, and responsible reporting of security vulnerabilities on Web2 platforms.
+- **Attack Vector Analysis:** Deep-dive analysis into Injection flaws, Cross-Site Scripting (XSS), Server-Side Request Forgery (SSRF), and business logic bypasses.
 
 ---
 
 ## 🛠 Technical Skills
-- Solidity
-- Foundry (Testing & PoC Simulation)
-- Hardhat
-- Slither (Static Analysis)
-- Echidna (Fuzz Testing)
-- EVM Call Trace Analysis
+- **Security Assessment Tools:** Burp Suite Professional/Community, Nmap, ffuf / Gobuster, SQLmap, Wireshark
+- **Languages & Scripting:** Python, JavaScript, Bash Shell Scripting
+- **Environment & OS:** Linux (Kali Linux command-line tooling and automation)
+- **Methodology:** Manual HTTP/HTTPS traffic analysis, request tampering, and threat modeling
 
 ---
 
-## 📂 Public Work
-- Manual Security Audit Reports
-- Vulnerability Research Lab (Intentionally Vulnerable Contracts)
-- Proof-of-Concept Exploit Simulations
-- CTF & Security Challenge Solutions
+## 📂 Public Work & Achievements
+- **Valid Bug Bounty Findings:** Successfully identified and reported verified security vulnerabilities in Web2 production environments.
+- **Practical Labs & Training:** Consistent hands-on exploitation practice via Labs Programs.
 
 ---
 
 ## 🧠 Research Philosophy
-Focused on understanding protocol design decisions, risk assumptions, and distinguishing between:
-- Bug class
-- Bug variant
-- By-design risk
-- Business trade-offs
+Focused on application logic depth over automated noise, emphasizing:
+- Thorough manual inspection of request-response lifecycles.
+- Discovering subtle business logic flaws that standard scanners overlook.
+- Clear, reproducible proof-of-concepts and actionable remediation recommendations for engineering teams.
